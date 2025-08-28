@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ARMAN SOCIAL MEDIA BOOSTER</title>
+
+  <style>
+
+    body {font-family: Arial, sans-serif; background:#f9f9f9; margin:0; padding:0;}
+
+    header {background:#111; color:white; padding:20px; text-align:center;}
+
+    h1 {margin:0;}
+
+    .container {padding:20px; max-width:900px; margin:auto;}
+
+    .service {background:white; padding:15px; margin:10px 0; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+
+    .service h2 {margin:0 0 10px; font-size:18px; color:#111;}
+
+    .price {color:green; font-weight:bold;}
+
+    footer {text-align:center; padding:20px; background:#111; color:white; margin-top:20px;}
+
+    a.whatsapp {display:inline-block; margin-top:10px; background:#25D366; color:white; padding:10px 20px; border-radius:5px; text-decoration:none;}
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>ARMAN SOCIAL MEDIA BOOSTER</h1>
+
+    <p>Cheap & Fast Social Media Services</p>
+
+  </header>
+
+  <div class="container">
+
+    <div class="service">
+
+      <h2>TikTok Services</h2>
+
+      <p>1000 Likes - <span class="price">Rs.150</span></p>
+
+      <p>10k Views - <span class="price">Rs.150</span></p>
+
+      <p>5000 Likes - <span class="price">Rs.399</span></p>
+
+      <p>30k Views - <span class="price">Rs.199</span></p>
+
+      <p>10k Likes - <span class="price">Rs.550</span></p>
+
+      <p>100k Views - <span class="price">Rs.350</span></p>
+
+      <
